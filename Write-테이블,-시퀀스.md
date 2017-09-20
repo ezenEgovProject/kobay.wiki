@@ -1,7 +1,8 @@
 create table auction( 
 member_unq number not null, 
 Auction_unq number not null primary key, 
-category varchar2(10) not null, 
+Lcategory varchar2(10) not null, 
+Mcategory varchar2(10) not null, 
 sdate timestamp not null, 
 edate timestamp not null, 
 title varchar2(100) not null, 
