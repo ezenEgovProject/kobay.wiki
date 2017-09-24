@@ -15,8 +15,11 @@ sellerPhone number not null, <br/>
 detail varchar2(4000) not null, <br/>
 auction_del number(1) not null /* 게시글 노출여부 (1=노출, 2=비노출) */); <br/> <br/>
  <br/>
-create sequence auction_seq increment by 1 start with 1 maxvalue 999999;  <br/>
- <br/>
+create sequence auction_seq <br/>
+increment by 1 <br/>
+start with 1 <br/>
+maxvalue 999999;  <br/>
+ <br/><br/>
 create table category(
 ctgcd varchar2(10) not null /* 카테고리 코드 */,
 ctgnm varchar2(50) not null)/* 카테고리 이름 */;
