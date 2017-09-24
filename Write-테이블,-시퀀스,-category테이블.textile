@@ -1,8 +1,8 @@
 create table auction( 
 member_unq number not null /* 로그인한 멤버의 unq값을 받아옴 */, 
 Auction_unq number not null primary key, 
-Lcategory varchar2(10) not null /* 대분류 */,
-Mcategory varchar2(10) not null /* 중분류 */,
+Lcategory varchar2(10) not null /*대분류*/,
+Mcategory varchar2(10) not null /*중분류*/,
 sdate timestamp not null, 
 edate timestamp not null, 
 title varchar2(100) not null, 
