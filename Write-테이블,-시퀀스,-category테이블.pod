@@ -20,7 +20,7 @@ increment by 1 <br/>
 start with 1 <br/>
 maxvalue 999999;  <br/>
  <br/><br/>
-create table category(
+create table category( <br/>
 ctgcd varchar2(10) not null /* 카테고리 코드 */, <br/>
 ctgnm varchar2(50) not null)/* 카테고리 이름 */; <br/>
  <br/>
